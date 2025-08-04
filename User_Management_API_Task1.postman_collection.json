@@ -1,0 +1,97 @@
+{
+  "info": {
+    "_postman_id": "23456b12-0c77-4d94-99e4-user-task1",
+    "name": "User_Management_API_Task1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5009/users",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5009",
+          "path": ["users"]
+        }
+      }
+    },
+    {
+      "name": "Get User by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5009/users/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5009",
+          "path": ["users", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"krish\",\n  \"email\": \"krish@example.com\",\n  \"password\": \"pass123\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5009/users",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5009",
+          "path": ["users"]
+        }
+      }
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"krishraj\",\n  \"email\": \"krishraj@example.com\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5009/users/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5009",
+          "path": ["users", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete User",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5009/users/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5009",
+          "path": ["users", "1"]
+        }
+      }
+    }
+  ]
+}
